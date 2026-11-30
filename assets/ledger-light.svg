@@ -12,7 +12,7 @@
 <text x="584.3" y="118.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#ffffff">8.6 ms</text>
 <rect x="799.6" y="89" width="52" height="24" rx="12" fill="#dafbe1"/><text x="825.8" y="105" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#116329">−33%</text>
 <line x1="380" y1="138" x2="852" y2="138" stroke="#eaeef2"/>
-<text x="28" y="179" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">style re-parses (400 squares re-rendered)</text>
+<text x="28" y="179" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">style re-parses per render (400 squares)</text>
 <rect x="380" y="152" width="316" height="20" rx="5" fill="#ffcecb"/>
 <text x="688" y="166.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#a40e26">400</text>
 <rect x="380" y="178" width="316" height="20" rx="5" fill="#f6f8fa"/>
@@ -46,17 +46,15 @@
 <rect x="776.8" y="385" width="75" height="24" rx="12" fill="#dafbe1"/><text x="814.4" y="401" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#116329">instant</text>
 <line x1="28" y1="434" x2="852" y2="434" stroke="#eaeef2"/>
 <text x="28" y="464" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#1f2328">keyboard-controller</text>
-<text x="28" y="486" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">CI minutes on outdated runs (300 PR runs)</text>
+<text x="28" y="486" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">outdated CI runs, in 300 PR runs</text>
 <rect x="380" y="448" width="316" height="20" rx="5" fill="#ffcecb"/>
-<text x="688" y="462.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#a40e26">~295 min</text>
-<rect x="380" y="474" width="316" height="20" rx="5" fill="#f6f8fa"/>
-<rect x="380" y="474" width="4" height="20" rx="2" fill="#1a7f37"/>
-<text x="392.0" y="488.5" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#1a7f37">cancelled</text>
-<rect x="723.6" y="459" width="128" height="24" rx="12" fill="#dafbe1"/><text x="787.8" y="475" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#116329">~295 min saved</text>
+<text x="688" y="462.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#a40e26">~295 min (est.)</text>
+<text x="392.0" y="488.5" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#1a7f37">cancelled on a new push</text>
+<rect x="761.6" y="459" width="90" height="24" rx="12" fill="#dafbe1"/><text x="806.8" y="475" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#116329">cancelled</text>
 <line x1="28" y1="508" x2="852" y2="508" stroke="#eaeef2"/>
 <text x="28" y="538" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#1f2328">react-native-screens</text>
 <rect x="222.0" y="525" width="66" height="18" rx="9" fill="#fff8c5"/><text x="255.0" y="538" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#7d4e00">in review</text>
-<text x="28" y="560" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">extra header height over a bottom cutout</text>
+<text x="28" y="560" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">extra header height, on my emulator</text>
 <rect x="380" y="522" width="316" height="20" rx="5" fill="#ffcecb"/>
 <text x="688" y="536.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#a40e26">96 px</text>
 <rect x="380" y="548" width="316" height="20" rx="5" fill="#f6f8fa"/>

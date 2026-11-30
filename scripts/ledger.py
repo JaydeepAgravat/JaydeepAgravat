@@ -8,12 +8,13 @@ from xml.sax.saxutils import escape
 ROWS = [
     # repo, what was measured, before label, after label, after/before ratio, change badge, merged?
     ("uniwind", "time per render", "12.8 ms", "8.6 ms", 8.6 / 12.8, "−33%", True),
-    ("uniwind", "style re-parses (400 squares re-rendered)", "400", "0", 0, "−100%", True),
+    ("uniwind", "style re-parses per render (400 squares)", "400", "0", 0, "−100%", True),
     ("rnmapbox/maps", "image requests on first load (30 images)", "60", "30", 30 / 60, "−50%", True),
     ("rnmapbox/maps", "image requests to add one image", "32", "1", 1 / 32, "−97%", True),
     ("rnmapbox/maps", "time for icons to return after panning away", "~24 s", "instant", 0, "instant", True),
-    ("keyboard-controller", "CI minutes on outdated runs (300 PR runs)", "~295 min", "cancelled", 0, "~295 min saved", True),
-    ("react-native-screens", "extra header height over a bottom cutout", "96 px", "0 px", 0, "−96 px", False),
+    # no after measurement exists, so no after bar
+    ("keyboard-controller", "outdated CI runs, in 300 PR runs", "~295 min (est.)", "cancelled on a new push", None, "cancelled", True),
+    ("react-native-screens", "extra header height, on my emulator", "96 px", "0 px", 0, "−96 px", False),
 ]
 
 THEMES = {
@@ -67,9 +68,12 @@ def svg(theme: str) -> str:
         # bars: before is always full width, after is scaled to it
         out.append(f'<rect x="{BAR_X}" y="{y + 14}" width="{BAR_W}" height="20" rx="5" fill="{c["before"]}"/>')
         out.append(f'<text x="{BAR_X + BAR_W - 8}" y="{y + 28.5}" text-anchor="end" font-family="{MONO}" font-size="12.5" font-weight="600" fill="{c["before_text"]}">{escape(before)}</text>')
-        aw = BAR_W * ratio
-        out.append(f'<rect x="{BAR_X}" y="{y + 40}" width="{BAR_W}" height="20" rx="5" fill="{c["track"]}"/>')
-        if aw >= 4:
+        aw = BAR_W * (ratio or 0)
+        if ratio is not None:
+            out.append(f'<rect x="{BAR_X}" y="{y + 40}" width="{BAR_W}" height="20" rx="5" fill="{c["track"]}"/>')
+        if ratio is None:
+            pass
+        elif aw >= 4:
             out.append(f'<rect x="{BAR_X}" y="{y + 40}" width="{aw:.1f}" height="20" rx="5" fill="{c["after"]}"/>')
         else:
             out.append(f'<rect x="{BAR_X}" y="{y + 40}" width="4" height="20" rx="2" fill="{c["after"]}"/>')
