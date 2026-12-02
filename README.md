@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <code>3 merged</code> · <code>1 fixed after my repro</code> · <code>4 in review</code>
+  <code>4 merged</code> · <code>1 fixed after my repro</code> · <code>5 in review</code>
 </p>
 
 <p align="center">
@@ -32,6 +32,10 @@ Before and after, in libraries other teams maintain.
 ---
 
 <h3 id="merged">Merged</h3>
+
+#### <img src="https://avatars.githubusercontent.com/u/91980534?v=4&s=40" width="20" height="20" alt=""> nitro-ui · [#908](https://github.com/margelo/nitro-ui/pull/908) · merged the same day
+
+In NitroUI, `clearTimeout`, `clearInterval` and `cancelAnimationFrame` threw on an `undefined` ID, which a lot of React cleanup code passes. Now they do nothing, and the `setTimeout` delay is optional, matching the DOM typings. The maintainer asked me to accept only `undefined` and not convert other values, so I narrowed it, and it was merged a few hours later. Fixes [#903](https://github.com/margelo/nitro-ui/issues/903).
 
 #### <img src="https://avatars.githubusercontent.com/u/49320253?v=4&s=40" width="20" height="20" alt=""> rnmapbox/maps · [#4450](https://github.com/rnmapbox/maps/pull/4450) · merged one day after I opened it
 
@@ -65,6 +69,7 @@ The `ReanimatedTrueSheet` Jest mock dropped the `background` prop. Instead of a 
 
 | Pull request | What it does |
 | --- | --- |
+| <img src="https://avatars.githubusercontent.com/u/91980534?v=4&s=40" width="20" height="20" alt="">&nbsp;[nitro-ui #940](https://github.com/margelo/nitro-ui/pull/940) | A NitroUI app with a local module now bundles inside a monorepo. It's one line in the starter's `tsconfig.json`, which I chose over the bundler change the issue suggested because that one would break workspace packages with their own tsconfig. |
 | <img src="https://avatars.githubusercontent.com/u/56880679?v=4&s=40" width="20" height="20" alt="">&nbsp;[react-native-enriched-html #858](https://github.com/software-mansion/react-native-enriched-html/pull/858) | A `removeInvalidMentionContent` prop so an edit inside a mention removes the whole mention, on iOS, Android and web. The team accepted the proposal; one maintainer's comments are addressed, with an Android review to go. |
 | <img src="https://avatars.githubusercontent.com/u/56880679?v=4&s=40" width="20" height="20" alt="">&nbsp;[react-native-screens #5306](https://github.com/software-mansion/react-native-screens/pull/5306) | The Android stack header stops growing by a display cutout at the bottom of the screen (**96 px** on the test device), as agreed in the issue. |
 | <img src="https://avatars.githubusercontent.com/u/42239399?v=4&s=40" width="20" height="20" alt="">&nbsp;[Re.Pack #1532](https://github.com/callstack/repack/pull/1532) | Source maps respect `output.devtoolModuleFilenameTemplate`, so you choose the paths in `sources`. |
